@@ -1,0 +1,33 @@
+{
+  "navigation": {
+    "home": "Home",
+    "language": "Taal"
+  },
+  "hero": {
+    "title": "Excellentie in Staalhandel",
+    "subtitle": "Leidende staalhandel in de Noordwest-Europese corridor",
+    "description": "MJ PG Commodities verbindt staalproducenten en -consumenten in heel Europa met ongeëvenaarde expertise en betrouwbaarheid."
+  },
+  "origin": {
+    "title": "Ons Verhaal",
+    "content": "Opgericht door industrieveteranen Markus Jansen en Pieter Groenveld, ontstond MJ PG Commodities uit decennia van gecombineerde ervaring in staalhandel en logistiek. Ons diepgaande begrip van de Noordwest-Europese staalmarkt stelt ons in staat om uitzonderlijke waarde te leveren aan onze partners."
+  },
+  "founders": {
+    "title": "De Oprichters",
+    "mj": {
+      "name": "Markus Jansen",
+      "title": "Medeoprichter & Algemeen Directeur",
+      "description": "Met meer dan 20 jaar ervaring in staalhandel brengt Markus uitgebreide kennis van Europese staalmarkten en strategische partnerschappen."
+    },
+    "pg": {
+      "name": "Pieter Groenveld",
+      "title": "Medeoprichter & Operationeel Directeur",
+      "description": "Pieter's expertise in logistiek en supply chain management zorgt voor naadloze operaties binnen ons handelsnetwerk."
+    }
+  },
+  "contact": {
+    "title": "Contact",
+    "email": "info@mjpgcommodities.com",
+    "location": "Amsterdam, Nederland"
+  }
+}

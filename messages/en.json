@@ -1,0 +1,33 @@
+{
+  "navigation": {
+    "home": "Home",
+    "language": "Language"
+  },
+  "hero": {
+    "title": "Steel Trading Excellence",
+    "subtitle": "Leading steel trading operations in the North-West European corridor",
+    "description": "MJ PG Commodities connects steel producers and consumers across Europe with unmatched expertise and reliability."
+  },
+  "origin": {
+    "title": "Our Origin Story",
+    "content": "Founded by industry veterans Markus Jansen and Pieter Groenveld, MJ PG Commodities emerged from decades of combined experience in steel trading and logistics. Our deep understanding of the North-West European steel market enables us to deliver exceptional value to our partners."
+  },
+  "founders": {
+    "title": "The Founders",
+    "mj": {
+      "name": "Markus Jansen",
+      "title": "Co-Founder & Managing Director",
+      "description": "With over 20 years in steel trading, Markus brings extensive knowledge of European steel markets and strategic partnerships."
+    },
+    "pg": {
+      "name": "Pieter Groenveld",
+      "title": "Co-Founder & Operations Director", 
+      "description": "Pieter's expertise in logistics and supply chain management ensures seamless operations across our trading network."
+    }
+  },
+  "contact": {
+    "title": "Contact Us",
+    "email": "info@mjpgcommodities.com",
+    "location": "Amsterdam, Netherlands"
+  }
+}
